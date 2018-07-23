@@ -40,7 +40,7 @@
 * Are we planning to / can we publish these as NPM packages?
   * [ ] LD to create org for packages
 * `activity-list` - can we make this an NPM package?
-  * [ ] PW to raise on backlog for discussion - possibly
+  * [x] PW to raise on backlog for discussion - possibly
 
 #### Versioning
 * How do we want to version it?
@@ -48,7 +48,7 @@
 
 #### Rules
 * Decimal precision
-  * [ ] PW: Add notes to discussion
+  * [x] PW: Add notes to discussion
 * Telephone number validation? Any other missing formats?
   * **Answer:** Leave as is for now
 * Inheritance? Replace vs. append
@@ -71,26 +71,26 @@
   * Internal
   * Recommendation
 * Tool to output all rules and what they check
-  * [ ] PW add to backlog 
+  * [x] PW add to backlog 
 * Share link / accept JSON doc as a URL
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * Header: align with developer microsite
   * Links
   * About page
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * Line:col jump not super obvious
   * Maybe default to the first error selected to show the distinction
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * Experiment with different versions of filtering
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * What version of the validator
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * Font size of ACE is small
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * Task: Update `developer-microsite` to use the new data-models
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * Style guide - make sure sizes match
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 
 
 #### Validator testing
@@ -98,11 +98,11 @@
 * Checks that the validator actually applies the rules correctly
 
 * LD - generate spec jsonld from data-models
-* [ ] PW - add to coverage sheet:
+* [x] PW - add to coverage sheet:
   * what's implemented / severity / category
     
 #### Lower priorities
 * SPIKE: RPDE - taking X items off feed and validating them
   * Not validating the RPDE implementation
-  * [ ] PW add to backlog
+  * [x] PW add to backlog
 * Schema.org messages
